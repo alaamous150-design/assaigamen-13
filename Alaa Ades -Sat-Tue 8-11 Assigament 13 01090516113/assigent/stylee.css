@@ -1,0 +1,21 @@
+body {
+    background-color: #f8f9fa;
+    font-family: system-ui, -apple-system, sans-serif;
+    padding-top: 90px;
+}
+
+.task-column {
+    min-height: 350px;
+    max-height: 500px;
+    overflow-y: auto;
+}
+.kanban-row {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;      
+    width: 100%;
+}
+.kanban-col {
+    flex: 1;         
+    min-width: 0;    
+}
